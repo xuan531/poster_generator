@@ -1,0 +1,9 @@
+# 模型权重与缓存（约 2.2 GB，用 src/download_model.py 重新获取）
+models/
+
+# 运行输出
+outputs/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
